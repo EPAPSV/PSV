@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-27T16:21:57Z",
+  "atualizado": "2026-12-09T13:46:22Z",
   "livros": [
     {
       "id": "L001",
@@ -14,8 +14,8 @@
       "titulo": "A Filha da Fortuna",
       "autor": "",
       "origem": "Biblioteca da escola",
-      "estado": "Disponível",
-      "disponivelAPartir": null
+      "estado": "Pedido pendente",
+      "disponivelAPartir": "2027-01-08"
     },
     {
       "id": "L002",
