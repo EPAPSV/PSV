@@ -1,13 +1,13 @@
 {
-  "atualizado": "2026-12-09T17:26:38Z",
+  "atualizado": "2026-12-09T17:31:39Z",
   "livros": [
     {
       "id": "L001",
       "titulo": "A estranha ordem das coisas",
       "autor": "António Damásio",
       "origem": "Biblioteca Municipal",
-      "estado": "Pedido pendente",
-      "disponivelAPartir": "2027-01-08"
+      "estado": "Disponível",
+      "disponivelAPartir": null
     },
     {
       "id": "I052",
