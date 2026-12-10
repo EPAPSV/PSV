@@ -61,6 +61,10 @@ jobs:
         with:
           path: .
 
+      - name: Esperar que o pacote fique disponível
+        if: github.event_name != 'repository_dispatch' || steps.dados.outputs.mudou == 'true'
+        run: sleep 30
+
       - name: Publicar no GitHub Pages
         id: deployment
         if: github.event_name != 'repository_dispatch' || steps.dados.outputs.mudou == 'true'
