@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-09T17:31:39Z",
+  "atualizado": "2026-12-10T16:23:08Z",
   "livros": [
     {
       "id": "L001",
@@ -108,7 +108,7 @@
     {
       "id": "L007",
       "titulo": "A vegetariana",
-      "autor": "Hang Kang",
+      "autor": "Han Kang",
       "origem": "Biblioteca Municipal",
       "estado": "Disponível",
       "disponivelAPartir": null
@@ -132,7 +132,7 @@
     {
       "id": "L008",
       "titulo": "A Vida é uma anedota",
-      "autor": "Pedro Ribeiro",
+      "autor": "The Javna Brothers",
       "origem": "Biblioteca Municipal",
       "estado": "Disponível",
       "disponivelAPartir": null
@@ -292,7 +292,7 @@
     {
       "id": "L014",
       "titulo": "Dar ao pedal",
-      "autor": "Jorge Serqueira",
+      "autor": "Jorge Sequeira",
       "origem": "Biblioteca Municipal",
       "estado": "Disponível",
       "disponivelAPartir": null
@@ -460,7 +460,7 @@
     {
       "id": "L025",
       "titulo": "O verdadeiro regime anti-cancro",
-      "autor": "David Kharyat",
+      "autor": "David Khayat",
       "origem": "Biblioteca Municipal",
       "estado": "Disponível",
       "disponivelAPartir": null
@@ -548,7 +548,7 @@
     {
       "id": "L029",
       "titulo": "Salva por um escocês",
-      "autor": "Sarah Macleam",
+      "autor": "Sarah MacLean",
       "origem": "Biblioteca Municipal",
       "estado": "Disponível",
       "disponivelAPartir": null
