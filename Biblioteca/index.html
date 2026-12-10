@@ -100,6 +100,13 @@ const chave = t => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const cor = t => { let h = 0; for (const c of t) h = (h * 31 + c.charCodeAt(0)) % 360; return `hsl(${h},35%,38%)`; };
 
 function capaEl(l, zoom) {
+  if (l.imagem) {
+    const img = document.createElement("img");
+    img.className = "capa"; img.alt = "Capa de " + l.titulo; img.loading = "lazy";
+    img.src = l.imagem;
+    img.onerror = () => img.replaceWith(placeholder(l));
+    return img;
+  }
   if (l.capa) {
     const img = document.createElement("img");
     img.className = "capa"; img.alt = "Capa de " + l.titulo; img.loading = "lazy";
