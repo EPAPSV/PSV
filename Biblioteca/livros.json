@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-11T12:04:37Z",
+  "atualizado": "2026-12-11T16:24:30Z",
   "livros": [
     {
       "id": "L001",
@@ -126,8 +126,8 @@
       "titulo": "Cold Mountain",
       "autor": "Charles Frazier",
       "origem": "Biblioteca da escola",
-      "estado": "Disponível",
-      "disponivelAPartir": null
+      "estado": "Pedido pendente",
+      "disponivelAPartir": "46397"
     },
     {
       "id": "L013",
