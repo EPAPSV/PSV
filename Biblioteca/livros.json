@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-11T16:24:30Z",
+  "atualizado": "2026-12-14T12:13:45Z",
   "livros": [
     {
       "id": "L001",
@@ -126,22 +126,14 @@
       "titulo": "Cold Mountain",
       "autor": "Charles Frazier",
       "origem": "Biblioteca da escola",
-      "estado": "Pedido pendente",
-      "disponivelAPartir": "46397"
+      "estado": "Disponível",
+      "disponivelAPartir": null
     },
     {
       "id": "L013",
       "titulo": "Como fazer os outros gostar de si",
       "autor": "Nicholas Boothman",
       "origem": "Biblioteca Municipal",
-      "estado": "Disponível",
-      "disponivelAPartir": null
-    },
-    {
-      "id": "I050",
-      "titulo": "Código Da Vinci",
-      "autor": "Dan Brown",
-      "origem": "Biblioteca da escola",
       "estado": "Disponível",
       "disponivelAPartir": null
     },
@@ -221,6 +213,14 @@
       "id": "I049",
       "titulo": "O Capitão Alatriste",
       "autor": "Arturo Pérez-Reverte",
+      "origem": "Biblioteca da escola",
+      "estado": "Disponível",
+      "disponivelAPartir": null
+    },
+    {
+      "id": "I050",
+      "titulo": "O Código Da Vinci",
+      "autor": "Dan Brown",
       "origem": "Biblioteca da escola",
       "estado": "Disponível",
       "disponivelAPartir": null
